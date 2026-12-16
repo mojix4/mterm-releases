@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MTerm — Fast SSH client for Android, Windows &amp; iOS</title>
+<meta name="description" content="MTerm is a fast SSH client for Android, Windows and iOS: terminal, SFTP, port forwarding, snippets, one-tap 3X-UI / Marzban commands and fingerprint lock. No account, no middle server.">
+<meta property="og:title" content="MTerm — Fast SSH client">
+<meta property="og:description" content="Terminal, SFTP, port forwarding, snippets, one-tap 3X-UI / Marzban commands and fingerprint lock.">
+<meta property="og:image" content="https://mojix4.github.io/mterm-releases/icon.png">
+<meta name="theme-color" content="#121628">
+<link rel="icon" href="icon.png">
+<style>
+:root{--bg:#0d1020;--card:#161a2e;--line:#262b45;--text:#e8eaf3;--muted:#9aa0b8;--green:#22c068;--green2:#1a9e55}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Vazirmatn",Tahoma,sans-serif}
+a{color:var(--green)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding:48px 0 28px;text-align:center}
+header img{width:96px;height:96px;border-radius:22px;box-shadow:0 8px 30px rgba(34,192,104,.18)}
+h1{font-size:2.4rem;margin:16px 0 6px;letter-spacing:-.02em}
+.pitch{font-size:1.15rem;color:var(--muted);margin:0 auto;max-width:560px}
+.ver{display:inline-block;margin-top:14px;font-size:.85rem;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 12px}
+.dl{display:grid;gap:12px;margin:28px auto 8px;max-width:620px}
+@media(min-width:640px){.dl{grid-template-columns:repeat(3,1fr)}}
+.btn{display:flex;flex-direction:column;align-items:center;gap:2px;padding:16px 12px;border-radius:14px;text-decoration:none;font-weight:600;color:#fff;background:var(--card);border:1px solid var(--line)}
+.btn.primary{background:var(--green);border-color:var(--green);color:#06140c}
+.btn small{font-weight:400;opacity:.8;font-size:.8rem}
+.btn:active{transform:scale(.98)}
+.all{text-align:center;font-size:.9rem;color:var(--muted)}
+section{padding:36px 0;border-top:1px solid var(--line)}
+h2{font-size:1.4rem;margin:0 0 18px}
+.grid{display:grid;gap:14px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
+.f{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.f b{display:block;margin-bottom:4px}
+.f span{color:var(--muted);font-size:.93rem}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{white-space:nowrap;font-weight:600}
+code{background:#20253f;padding:1px 6px;border-radius:6px;font-size:.88em}
+.fa{direction:rtl;text-align:right}
+footer{padding:28px 0 48px;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+footer a{margin:0 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <img src="icon.png" alt="MTerm icon" width="96" height="96">
+  <h1>MTerm</h1>
+  <p class="pitch">Fast SSH client for Android, Windows &amp; iOS. Add a server once, connect with one tap. No account, no middle server.</p>
+  <p class="pitch fa" style="text-align:center">کلاینت SSH سریع برای اندروید، ویندوز و iOS؛ اتصال یک‌لمسی، بدون ثبت‌نام و بدون سرور واسطه.</p>
+  <span class="ver" id="ver">Latest release</span>
+  <div class="dl">
+    <a class="btn primary" id="dl-apk" href="https://github.com/mojix4/mterm-releases/releases/latest">🤖 Android<small>APK</small></a>
+    <a class="btn" id="dl-win" href="https://github.com/mojix4/mterm-releases/releases/latest">🪟 Windows<small>64-bit ZIP</small></a>
+    <a class="btn" id="dl-ios" href="https://github.com/mojix4/mterm-releases/releases/latest">🍏 iOS<small>unsigned IPA</small></a>
+  </div>
+  <p class="all"><a href="https://github.com/mojix4/mterm-releases/releases">All releases</a> · <a href="https://github.com/mojix4/mterm">Source code on GitHub</a></p>
+</header>
+
+<section>
+  <h2>Features</h2>
+  <div class="grid">
+    <div class="f"><b>⌨️ Full SSH terminal</b><span>xterm-256color, multiple sessions, customizable key bar with Ctrl, Esc, Tab, arrows, joystick and macros.</span></div>
+    <div class="f"><b>⚡ One-tap connect</b><span>Quick Connect with just an address and password; saved servers and passwords update themselves.</span></div>
+    <div class="f"><b>📁 SFTP file manager</b><span>Upload, download whole folders, rename, permissions and a built-in editor with find &amp; replace.</span></div>
+    <div class="f"><b>🔀 Port forwarding</b><span>Local, remote (-R) and dynamic SOCKS5, plus jump host and per-server SOCKS5 proxy.</span></div>
+    <div class="f"><b>🧩 3X-UI &amp; Marzban commands</b><span>Ready-made command library for server admin, 3X-UI, Marzban, Kariz and BackPack, updated weekly.</span></div>
+    <div class="f"><b>📝 Snippets</b><span>Your own commands with folders and {{variables}}, run with one tap or on many servers at once.</span></div>
+    <div class="f"><b>📊 Server tools</b><span>Live CPU, RAM and disk, processes, services, Docker, Cron, ports, domains &amp; SSL.</span></div>
+    <div class="f"><b>🛡️ Security check</b><span>Root login, password auth, firewall, fail2ban, updates and SSL in one tap, with copyable fixes.</span></div>
+    <div class="f"><b>🔒 Fingerprint lock</b><span>PIN or fingerprint app lock, host key verification, privacy mode and encrypted backup.</span></div>
+    <div class="f"><b>🔑 SSH keys</b><span>Password or key login, Ed25519 key generation, Keychain, import from ~/.ssh/config.</span></div>
+    <div class="f"><b>🎨 Make it yours</b><span>10 terminal colour schemes, fonts, light/dark theme, smart text selection.</span></div>
+    <div class="f"><b>🌍 9 languages</b><span>English, فارسی, العربية, Türkçe, Русский, Deutsch, Français, Español, 中文.</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Install</h2>
+  <table>
+    <tr><td>Android</td><td>Download the <code>.apk</code>, open it and allow installs from unknown sources.</td></tr>
+    <tr><td>Windows</td><td>Download the <code>.zip</code>, unzip it and run <code>MTerm.exe</code>.</td></tr>
+    <tr><td>iOS 15+</td><td>Sideload the <code>.ipa</code> with Sideloadly or AltStore (a free Apple ID needs re-signing every 7 days).</td></tr>
+    <tr><td>Updates</td><td>In the app: Settings › About › Check for updates. New versions install over the old one and keep your servers.</td></tr>
+  </table>
+</section>
+
+<section class="fa" lang="fa">
+  <h2>نصب</h2>
+  <table>
+    <tr><td>اندروید</td><td>فایل <code>apk</code> را دانلود کنید، باز کنید و «نصب از منابع ناشناس» را اجازه دهید.</td></tr>
+    <tr><td>ویندوز</td><td>فایل <code>zip</code> را باز کنید و <code>MTerm.exe</code> را اجرا کنید.</td></tr>
+    <tr><td>iOS</td><td>فایل <code>ipa</code> را با Sideloadly یا AltStore نصب کنید.</td></tr>
+  </table>
+</section>
+</div>
+
+<footer>
+  <a href="https://github.com/mojix4/mterm-releases">GitHub</a>
+  <a href="https://github.com/mojix4/mterm-releases/releases/latest">Download</a>
+  <a href="https://github.com/mojix4/mterm-releases/blob/main/LICENSE">MIT License</a>
+  <p>© 2026 mojix4</p>
+</footer>
+
+<script>
+// Point the buttons straight at the newest files; on any error they keep linking to the latest-release page.
+fetch("https://api.github.com/repos/mojix4/mterm-releases/releases/latest")
+  .then(function(r){ if(!r.ok) throw 0; return r.json(); })
+  .then(function(rel){
+    if(rel.tag_name){ document.getElementById("ver").textContent = "Latest: " + rel.tag_name; }
+    (rel.assets || []).forEach(function(a){
+      var n = a.name.toLowerCase(), id = null;
+      if(n.endsWith(".apk")) id = "dl-apk";
+      else if(n.endsWith(".zip") && n.indexOf("windows") >= 0) id = "dl-win";
+      else if(n.endsWith(".ipa")) id = "dl-ios";
+      if(id){ document.getElementById(id).href = a.browser_download_url; }
+    });
+  })
+  .catch(function(){});
+</script>
+</body>
+</html>
